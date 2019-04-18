@@ -1,0 +1,1 @@
+[Prev](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Next](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
